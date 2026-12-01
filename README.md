@@ -39,6 +39,8 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Genie](https://lumalabs.ai/genie) (Proprietary, Sign Up, Free): Generate 3D assets from text prompt.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Generate 2D or 3D assets for free in prompt to game creator.
 
+- [Doodle to Art](https://doodletoart.site/en) (Proprietary, Sign Up, Freemium): Sketch a composition and generate an illustration in a selected style. Each signed-in account gets one free successful original download; later images use prepaid credits.
+
 ## Texture Generation 🖼️🖌️
 
 ➡️ When you want to **generate textures for your assets**
