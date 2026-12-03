@@ -123,6 +123,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 
 ➡️ You want to generate game mechanics, game ideas, or other other components of your game (characters, story, items, etc.).
 
+- [Chunkyard](https://chunkyard.net/) (Proprietary, Paid): Game engine that connects to your Claude or Codex subscription to make top-down 2D games faster. Export to Windows, macOS, Linux and the web, or publish free to play.chunkyard.net.
 - [Ludo.ai](https://ludo.ai/) (Proprietary, Sign Up, Free, Paid): Ideation and research tool for game designers and developers, combining text and image generation with AI-powered search and trends tools.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Create via prompt to game. Then publish and share your 2D or 3D game via url (host for free).
 
