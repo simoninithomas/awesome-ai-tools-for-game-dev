@@ -39,6 +39,8 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Genie](https://lumalabs.ai/genie) (Proprietary, Sign Up, Free): Generate 3D assets from text prompt.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Generate 2D or 3D assets for free in prompt to game creator.
 
+- [Spatial Compiler](https://appliedmanifold.com) (Proprietary, Sign Up, Free): Your agent gets fully simulated, engine-ready 3D in seconds, from one call. Assets load in Godot, three.js, Unity, and Unreal. Get Free API Key at https://console.appliedmanifold.com.
+
 ## Texture Generation 🖼️🖌️
 
 ➡️ When you want to **generate textures for your assets**
