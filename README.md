@@ -59,6 +59,8 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 
 - [ControlNet](https://github.com/lllyasviel/ControlNet-v1-1-nightly) (Open Source, Apache 2, Free)
 
+- [Kling AI](https://kling.ai/) (Proprietary, Sign Up, Paid, Free Limited Credits): Generate concept art and consistent character reference sheets with Kling Image 4.0, plus official [MCP & Agent Skills](https://github.com/klingai-tech/claude-plugin) for game dev coding assistants.
+
 ## Code Generation/Assistant 👩‍💻
 
 ➡️ When you want **help in coding a function or there’s a bug in your code** and you want to know why.
@@ -79,6 +81,8 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
   Animation Tool.
 
 - [RadicalMotion.com](https://radicalmotion.com/) (Proprietary, Free, Paid, Sign Up)
+
+- [Kling AI Motion Control](https://kling.ai/) (Proprietary, Sign Up, Paid, Free Limited Credits): Transfer character motion from reference videos and generate cinematic game trailers or cutscenes with Kling 3.0 / O1.
 
 ## Voice Generation 🗣️
 
