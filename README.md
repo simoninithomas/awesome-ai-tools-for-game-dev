@@ -130,6 +130,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 
 ➡️ Want to search scripts generated using advanced LLMs like GPT-4?
 
+- [AI Game Vault](https://aigamevault.com/) (Proprietary, Free, No sign up): Search and compare 220+ AI tools for game development by category, price, license and engine, with games made with AI and their build logs. Also has a free MCP server so coding agents can search it.
 - [Haddock](https://www.haddock.ai/) (Proprietary, Sign Up, Free, Paid): Search AI-Generated Code for free from GPT-4, Copilot, etc. Generate code for gaming platforms such as Roblox, Unity, and Unreal.
 
 ## AI NPC
