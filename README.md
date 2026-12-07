@@ -46,6 +46,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Charmed Texture Generator](https://charmed.ai/splash/texture-generator) (Proprietary, Sign Up, Free): Generate UV-unwrapped textures for complex 3D objects.
 - [DreamTextures](https://github.com/carson-katri/dream-textures) (Open Source, Free): Create different types of textures with a **simple text prompt**.
 - [Stable Diffusion](https://huggingface.co/spaces/stabilityai/stable-diffusion) (Open Source, Free)
+- [imgtoimg-ai](https://imgtoimg-ai.net) (Proprietary, Free, No Sign Up): Restyle a texture or concept image from a text prompt in the browser, with no local GPU or model install.
 
 ## Image Generation 🖼️🪄
 
