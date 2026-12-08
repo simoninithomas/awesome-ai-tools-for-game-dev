@@ -38,6 +38,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Ready player me](https://readyplayer.me/) (Proprietary, Sign Up, Free): Generate and integrate avatars into games.
 - [Genie](https://lumalabs.ai/genie) (Proprietary, Sign Up, Free): Generate 3D assets from text prompt.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Generate 2D or 3D assets for free in prompt to game creator.
+- [MakerGIF](https://makergif.com/ai-sprite-sheet-generator) (Proprietary, Sign Up, Freemium): Generate transparent 32-bit RGBA animated GIFs and 2D character sprite sheets (Idle/Walk/Run/Attack) with Phaser 3 JSON and Sparrow v2 XML export, plus a free browser-local converter & WASD playtester.
 
 ## Texture Generation 🖼️🖌️
 
