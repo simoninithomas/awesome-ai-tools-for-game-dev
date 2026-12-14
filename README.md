@@ -38,6 +38,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Ready player me](https://readyplayer.me/) (Proprietary, Sign Up, Free): Generate and integrate avatars into games.
 - [Genie](https://lumalabs.ai/genie) (Proprietary, Sign Up, Free): Generate 3D assets from text prompt.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Generate 2D or 3D assets for free in prompt to game creator.
+- [GrokImage 3D Generator](https://grokimage.org/meshy-alternative) (Proprietary, Sign Up, Freemium): Convert a single portrait or concept image into a downloadable 3D .GLB asset in seconds in the browser.
 
 ## Texture Generation 🖼️🖌️
 
