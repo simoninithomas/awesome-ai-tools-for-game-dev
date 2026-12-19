@@ -125,6 +125,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 
 - [Ludo.ai](https://ludo.ai/) (Proprietary, Sign Up, Free, Paid): Ideation and research tool for game designers and developers, combining text and image generation with AI-powered search and trends tools.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Create via prompt to game. Then publish and share your 2D or 3D game via url (host for free).
+- [WeFork](https://wefork.ai/) (Proprietary, Free): Zero-install conversational AI game studio and remixable browser game community. Generate 2D/3D HTML5 & WebGL games via dialogue and one-click Fork/Remix community games with creator lineage.
 
 ## Search Engine 🔍
 
