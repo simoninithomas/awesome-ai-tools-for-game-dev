@@ -38,6 +38,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Ready player me](https://readyplayer.me/) (Proprietary, Sign Up, Free): Generate and integrate avatars into games.
 - [Genie](https://lumalabs.ai/genie) (Proprietary, Sign Up, Free): Generate 3D assets from text prompt.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Generate 2D or 3D assets for free in prompt to game creator.
+- [SpriteRelay](https://www.spriterelay.com/) (Proprietary, Paid): Local Aseprite MCP server for editing real .aseprite layers, frames, tags, and palettes live with native undo or in staged batch exports (from $7.99 once; licensed Aseprite required).
 
 ## Texture Generation 🖼️🖌️
 
