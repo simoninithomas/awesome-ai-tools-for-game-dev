@@ -38,6 +38,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Ready player me](https://readyplayer.me/) (Proprietary, Sign Up, Free): Generate and integrate avatars into games.
 - [Genie](https://lumalabs.ai/genie) (Proprietary, Sign Up, Free): Generate 3D assets from text prompt.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Generate 2D or 3D assets for free in prompt to game creator.
+- [Tripo MCP](https://github.com/AceDataCloud/TripoMCP) (Open Source adapter, API key, Paid): Build a 3D prop from a reference image or multiple views, then export it as GLTF or FBX through the metered API.
 
 ## Texture Generation 🖼️🖌️
 
