@@ -20,6 +20,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Code Generation/Assistant](#code-generationassistant-)
 - [Animation video Mocap](#animation-video-mocap-)
 - [Voice Generation](#voice-generation-%EF%B8%8F)
+- [Music & Sound Effects](#music--sound-effects-)
 - [Speech Recognition](#speech-recognition-)
 - [Conversational Models](#conversational-models)
 - [Game Design](#game-design-)
@@ -90,6 +91,12 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Bark](https://github.com/suno-ai/bark) (Open Source): Bark can generate highly realistic, multilingual speech as well as other audio - including music, background noise and simple sound effects.
 
 - [Replica Studios](https://replicastudios.com/) (Sign Up, Proprietary, Free): AI voice actors for games
+
+## Music & Sound Effects 🎵
+
+➡️ You want to add **music and sound effects to your game**.
+
+- [Sauravel](https://sauravel.com) (Proprietary, Sign Up, Free, Paid): Coding agent scans for missing sounds; shape picks from 100,000+ CC0/CC-BY commercial SFX or AI-generated SFX/music in a sound-shaping console, auto-installed into your repo via remote MCP with CREDITS.md.
 
 ## Speech Recognition 💬
 
