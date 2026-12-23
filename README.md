@@ -80,6 +80,8 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 
 - [RadicalMotion.com](https://radicalmotion.com/) (Proprietary, Free, Paid, Sign Up)
 
+- [MakeAIVideo](https://makeaivideo.ai/) (Proprietary, Sign Up, Free, Paid): AI video generator for creating game trailers, cutscenes, and animated clips from text prompts and images.
+
 ## Voice Generation 🗣️
 
 ➡️ You want to create **voice dialogues in my game using AI actors**.
