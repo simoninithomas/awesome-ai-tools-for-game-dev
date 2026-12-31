@@ -38,6 +38,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Ready player me](https://readyplayer.me/) (Proprietary, Sign Up, Free): Generate and integrate avatars into games.
 - [Genie](https://lumalabs.ai/genie) (Proprietary, Sign Up, Free): Generate 3D assets from text prompt.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Generate 2D or 3D assets for free in prompt to game creator.
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md UI specs, color palettes, typography scales, and Tailwind v4 CSS variables from any webpage.
 
 ## Texture Generation 🖼️🖌️
 
