@@ -125,6 +125,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 
 - [Ludo.ai](https://ludo.ai/) (Proprietary, Sign Up, Free, Paid): Ideation and research tool for game designers and developers, combining text and image generation with AI-powered search and trends tools.
 - [Rosebud AI](https://https://play.rosebud.ai/home) (Proprietary, Sign Up, Free): Create via prompt to game. Then publish and share your 2D or 3D game via url (host for free).
+- [DSH Explore](https://dshapp.ai/gallery?channel=games&lang=en) (Free, No Sign Up for play): Try AI-built browser games and use a prompt template to prototype a one-button mechanic with a test for its controls.
 
 ## Search Engine 🔍
 
