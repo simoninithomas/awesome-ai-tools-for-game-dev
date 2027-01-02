@@ -58,6 +58,7 @@ You have other tools to add? **[Please contribute](https://github.com/simoninith
 - [Leonardo AI](https://app.leonardo.ai/) (Proprietary, Sign Up, Paid, Free Limited daily generations)
 
 - [ControlNet](https://github.com/lllyasviel/ControlNet-v1-1-nightly) (Open Source, Apache 2, Free)
+- [WOBverse](https://wobverse.com/en/) (Proprietary, No Sign Up, Free) - Browser photo editor and animator with on-device background/object removal, upscaling, 59 color styles, region motion, and APNG/WebP/AVIF/GIF/WebM/MP4 export.
 
 ## Code Generation/Assistant 👩‍💻
 
